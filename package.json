@@ -26,6 +26,7 @@
     "demo:managed": "node examples/03-managed-agent.ts",
     "demo:live": "node --env-file-if-exists=.env examples/04-live-model.ts",
     "demo:code:live": "node --env-file-if-exists=.env examples/05-code-agent-live.ts",
+    "demo:documents": "node examples/06-local-documents.ts",
     "cli": "node --env-file-if-exists=.env src/cli.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

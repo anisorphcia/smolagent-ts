@@ -27,6 +27,15 @@ export type {
   ToolEventObserver,
 } from "./tools/tool.ts";
 export { calculatorTool, finalAnswerTool } from "./tools/default-tools.ts";
+export { createReadTextFileTool } from "./tools/read-text-file.ts";
+export type { ReadTextFileToolOptions } from "./tools/read-text-file.ts";
+export type { TextFileResult } from "./tools/text-file-access.ts";
+export { createSearchTextFilesTool } from "./tools/search-text-files.ts";
+export type {
+  SearchTextFilesToolOptions,
+  TextSearchMatch,
+  SearchTextFilesResult,
+} from "./tools/search-text-files.ts";
 export { managedAgentTool } from "./tools/managed-agent.ts";
 export type { Schema } from "./tools/schema.ts";
 export { validate } from "./tools/schema.ts";
