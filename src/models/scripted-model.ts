@@ -31,7 +31,11 @@ export const toolReply = (
   args: import("../core/json.ts").JsonValue,
   id = crypto.randomUUID(),
 ): ModelResponse => ({
-  message: { role: "assistant", content: "", toolCalls: [{ id, name, arguments: args }] },
+  message: {
+    role: "assistant",
+    content: "",
+    toolCalls: [{ id, name, arguments: args }],
+  },
 });
 export const textReply = (content: string): ModelResponse => ({
   message: { role: "assistant", content },

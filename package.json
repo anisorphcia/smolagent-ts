@@ -27,6 +27,7 @@
     "demo:live": "node --env-file-if-exists=.env examples/04-live-model.ts",
     "demo:code:live": "node --env-file-if-exists=.env examples/05-code-agent-live.ts",
     "demo:documents": "node examples/06-local-documents.ts",
+    "demo:mcp": "node examples/07-mcp-stdio.ts",
     "cli": "node --env-file-if-exists=.env src/cli.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -38,6 +39,7 @@
     ]
   },
   "dependencies": {
+    "@modelcontextprotocol/client": "2.3.1",
     "quickjs-emscripten": "0.32.0"
   },
   "devDependencies": {

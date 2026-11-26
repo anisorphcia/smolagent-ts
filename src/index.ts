@@ -37,6 +37,10 @@ export type {
   SearchTextFilesResult,
 } from "./tools/search-text-files.ts";
 export { managedAgentTool } from "./tools/managed-agent.ts";
+export { loadMcpTools, McpProtocolError, McpRemoteToolError } from "./tools/mcp.ts";
+export type { McpToolClient, McpRequestOptions } from "./tools/mcp.ts";
+export { StdioMcpClient } from "./tools/mcp-stdio.ts";
+export type { StdioMcpClientOptions } from "./tools/mcp-stdio.ts";
 export type { Schema } from "./tools/schema.ts";
 export { validate } from "./tools/schema.ts";
 export { QuickJSExecutor } from "./executors/quickjs-executor.ts";
